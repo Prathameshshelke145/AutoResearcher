@@ -1,0 +1,12 @@
+.env.example
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+output/images/*.png
+output/images/*.jpg
+output/images/*.jpeg
+output/images/*.webp
+*.md.bak
+.streamlit/secrets.toml
