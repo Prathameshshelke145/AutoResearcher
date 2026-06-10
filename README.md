@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✍️ AI Blog Writer
+# ✍️ AutoResearcher
 
 **A production-grade, multi-agent blog generation pipeline**  
 powered by LangGraph · Groq LLMs · Tavily Search · Gemini Image Generation
@@ -17,7 +17,7 @@ powered by LangGraph · Groq LLMs · Tavily Search · Gemini Image Generation
 
 ## 📖 Overview
 
-AI Blog Writer transforms a single blog topic into a **fully written, research-backed, image-illustrated Markdown blog post** — with a human-in-the-loop outline review baked into the pipeline.
+AutoResearcher transforms a single blog topic into a **fully written, research-backed, image-illustrated Markdown blog post** — with a human-in-the-loop outline review baked into the pipeline.
 
 The system autonomously decides how much research is needed (none / web / web + papers), plans a 5-section outline, writes all sections in parallel, and optionally generates contextual images via Gemini — all driven through a polished Streamlit UI.
 
